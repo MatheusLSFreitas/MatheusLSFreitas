@@ -1,101 +1,64 @@
-<!-- HEADER -->
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:09090F,50:17172E,100:312E81&text=MATHEUS%20FREITAS&fontSize=42&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" />
-</div>
-
-<!-- INTRODUCTION -->
-
 <div align="center">
 
-  <h1>Hey, I'm Matheus Freitas! 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=header&color=gradient&text=Matheus%20Freitas&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Engenharia%20da%20Computa%C3%A7%C3%A3o%20%C2%B7%20Desenvolvimento%20de%20Software&descSize=18&descAlignY=62" alt="Matheus Freitas" />
 
-  <p>
-    <img src="https://img.shields.io/badge/GitHub-Developer-7C3AED?style=flat-square&logo=github&logoColor=white" />
-    <img src="https://img.shields.io/badge/Theme-Dark-111827?style=flat-square&logo=darkreader&logoColor=white" />
-  </p>
+<a href="https://www.linkedin.com/in/matheus-freitas-24b21023a" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
+</a>
 
 </div>
 
-<br>
+---
 
-<!-- SOCIAL LINKS -->
+## 👋 Sobre mim
+
+Graduando em **Engenharia da Computação** no **UNASP (Campus Hortolândia)**, com foco em desenvolvimento de software para web e mobile. Gosto de transformar problemas reais do dia a dia em sistemas que funcionam, desde o levantamento de requisitos até os testes e a documentação.
+
+---
+
+## 🚀 Projetos em destaque
+
+### 🍽️ Good Food: sistema de pedidos para restaurante universitário
+Sistema web de automação de pedidos do restaurante universitário do UNASP, desenvolvido como Trabalho de Conclusão de Curso. Reúne cardápio com fotos e preços, carrinho, número automático do pedido, painel administrativo, histórico de pedidos, painel de senhas e acompanhamento do status em tempo real, com uso em celular e em computador.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+### 🏷️ FarmaConnect: aplicativo Android com etiquetas Bluetooth
+Projeto acadêmico em equipe: aplicativo Android que se comunica por Bluetooth com impressora de etiquetas, voltado ao contexto de farmácias.
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Bluetooth](https://img.shields.io/badge/Bluetooth-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
+
+---
+
+## 🛠️ Tecnologias
+
+**Linguagens**
+
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,php" alt="Linguagens" />
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=html,react,vite,tailwind" alt="Front-end" />
+
+**Dados e sistemas**
+
+<img src="https://skillicons.dev/icons?i=mysql,supabase,linux" alt="Dados e sistemas" />
+
+---
+
+## 📊 Atividade no GitHub
 
 <div align="center">
-
-  <a href="https://www.linkedin.com/in/matheus-freitas-24b21023a/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
-    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
+  <img src="https://streak-stats.demolab.com?user=MatheusLSFreitas&locale=pt_BR&theme=dracula&hide_border=true&border_radius=8" height="150" alt="Estatísticas de contribuição" />
 </div>
 
-<br>
-
-<!-- TECHNOLOGIES -->
-
-<h2 align="center">⚡ TECHNOLOGIES</h2>
+---
 
 <div align="center">
-
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,react,html,mysql,linux,php&theme=dark" />
-
-</div>
-
-<br>
-
-<!-- GITHUB STATISTICS -->
-
-<h2 align="center">📊 GITHUB STATISTICS</h2>
-
-<div align="center">
-
-  <img height="160em" src="https://streak-stats.demolab.com?user=MatheusLSFreitas&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117" />
-
-</div>
-
-<br>
-
-<!-- GITHUB TROPHIES -->
-
-<h2 align="center">🏆 GITHUB TROPHIES</h2>
-
-<div align="center">
-
-  <img src="https://raw.githubusercontent.com/MatheusLSFreitas/MatheusLSFreitas/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" width="100%" />
-
-</div>
-
-<br>
-
-<!-- CONTRIBUTION GAME -->
-
-<h2 align="center">🎮 CONTRIBUTION GAME</h2>
-
-<div align="center">
-
-  <picture>     <source       media="(prefers-color-scheme: dark)"       srcset="https://raw.githubusercontent.com/MatheusLSFreitas/MatheusLSFreitas/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
-
-<source
-  media="(prefers-color-scheme: light)"
-  srcset="https://raw.githubusercontent.com/MatheusLSFreitas/MatheusLSFreitas/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-
-<img
-  alt="Bomberman Contribution Graph"
-  src="https://raw.githubusercontent.com/MatheusLSFreitas/MatheusLSFreitas/pacman-output/bomberman-contribution-graph.svg?game=bomberman"
-  width="100%">
-
-  </picture>
-
-</div>
-
-<br>
-
-<!-- FOOTER -->
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:312E81,50:17172E,100:09090F" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=gradient" alt="" />
 </div>
